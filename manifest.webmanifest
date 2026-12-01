@@ -1,0 +1,10 @@
+{
+  "id": "./", "name": "Mainfilm Marker", "short_name": "Marker", "description": "Marker am Set, bildgenau im Schnitt.", "lang": "de", "dir": "ltr",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#1a0327", "theme_color": "#2b0240", "categories": ["photo", "productivity"],
+  "icons": [
+    { "src": "symbol/symbol.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "symbol/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "symbol/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "symbol/512m.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
